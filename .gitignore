@@ -1,0 +1,12 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.local
+.pytest_cache/
+.DS_Store
+# Product data you import is yours; remove this line if you want to commit your catalogue.
+# backend/data/products.json

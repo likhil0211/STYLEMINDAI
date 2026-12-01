@@ -1,0 +1,4 @@
+# Optional: enables garment recognition (ENABLE_CLIP=true). Large downloads (torch + ~600 MB weights).
+-r requirements.txt
+open_clip_torch>=2.24
+torch>=2.2

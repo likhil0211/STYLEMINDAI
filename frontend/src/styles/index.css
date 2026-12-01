@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-ivory text-charcoal font-sans antialiased; overflow-x: hidden; }
+  h1, h2, h3 { @apply font-serif; letter-spacing: -0.01em; }
+  :focus-visible { outline: 2px solid #202020; outline-offset: 2px; border-radius: 6px; }
+}
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply bg-charcoal text-ivory hover:bg-black; }
+  .btn-ghost { @apply border border-charcoal/20 bg-white text-charcoal hover:border-charcoal; }
+  .chip { @apply inline-flex items-center gap-1.5 rounded-full border border-charcoal/15 bg-white px-3.5 py-1.5 text-sm transition hover:border-charcoal; }
+  .chip-on { @apply border-charcoal bg-charcoal text-ivory; }
+  .field { @apply w-full rounded-xl border border-charcoal/15 bg-white px-4 py-2.5 text-sm placeholder:text-charcoal/40 focus:border-charcoal focus:outline-none; }
+  .card { @apply rounded-2xl bg-white shadow-card; }
+  .container-x { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+  .eyebrow { @apply text-xs font-semibold uppercase tracking-[0.18em] text-taupe; }
+}
